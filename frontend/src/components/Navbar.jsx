@@ -26,10 +26,9 @@ export default function Navbar() {
           </div>
           <nav className="hidden md:flex md:flex-1 items-center justify-center gap-6 text-sm">
             <Link className="text-yellow-600 hover:text-black" to="/">Home</Link>
-            <Link className="text-yellow-600 hover:text-black" to="/about">About</Link>
+            <Link className="text-yellow-600 hover:text-black" to="/about">About Company</Link>
             <Link className="text-yellow-600 hover:text-black" to="/offerings">Services</Link>
             <Link className="text-yellow-600 hover:text-black" to="/portfolio">Portfolio</Link>
-            <Link className="text-yellow-600 hover:text-black" to="/news">News</Link>
             <Link className="text-yellow-600 hover:text-black" to="/contact">Contact</Link>
           </nav>
           <div className="flex items-center gap-4 text-sm md:hidden">
@@ -62,10 +61,9 @@ export default function Navbar() {
             </div>
             <nav className="p-4 space-y-3 text-sm text-left">
               <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/">Home</Link>
-              <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/about">About</Link>
+              <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/about">About Company</Link>
               <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/offerings">Services</Link>
               <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/portfolio">Portfolio</Link>
-              <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/news">News</Link>
               <Link onClick={() => setOpen(false)} className="block text-yellow-600 hover:text-black" to="/contact">Contact</Link>
               <button
                 onClick={() => setOpen(false)}

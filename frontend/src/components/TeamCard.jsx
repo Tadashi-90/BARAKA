@@ -1,4 +1,4 @@
-export default function TeamCard({ name, role, description, image, email, phone, facebook, linkedin, twitter }) {
+export default function TeamCard({ name, role, description, image, email, phone, phones = [], facebook, linkedin, twitter }) {
   return (
     <div className="bg-white rounded-xl shadow-sm border border-neutral-200 p-5 flex items-center gap-6">
       <div className="shrink-0">
@@ -11,7 +11,13 @@ export default function TeamCard({ name, role, description, image, email, phone,
         <div className="mt-1 text-amber-600 font-semibold">{role}</div>
         <p className="mt-3 text-neutral-600">{description}</p>
         {email && <div className="mt-3 text-sm text-neutral-700">Email: {email}</div>}
-        {phone && <div className="text-sm text-neutral-700">Phone: {phone}</div>}
+        {phones.length > 0 ? (
+          <div className="text-sm text-neutral-700">
+            Phone: {phones.join(" / ")}
+          </div>
+        ) : (
+          phone && <div className="text-sm text-neutral-700">Phone: {phone}</div>
+        )}
         <div className="mt-4 flex items-center gap-3">
           {facebook && (
             <a href={facebook} target="_blank" rel="noreferrer" className="rounded-full border border-neutral-300 px-2.5 py-1 text-sm text-neutral-700 hover:border-amber-600 hover:text-amber-700">

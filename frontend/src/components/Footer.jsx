@@ -15,17 +15,18 @@ export default function Footer() {
           <p className="text-sm">+260 967 258 086</p>
         </div>
         <div>
-          <h4 className="text-white font-semibold">Company</h4>
+          <h4 className="text-white font-semibold">Navigation</h4>
           <ul className="mt-3 space-y-2">
-            <li><Link to="/about" className="hover:text-white">About</Link></li>
-            <li><Link to="/leadership" className="hover:text-white">Leadership</Link></li>
-            <li><Link to="/projects" className="hover:text-white">Projects</Link></li>
+            <li><Link to="/" className="hover:text-white">Home</Link></li>
+            <li><Link to="/about" className="hover:text-white">About Company</Link></li>
+            <li><Link to="/offerings" className="hover:text-white">Services</Link></li>
+            <li><Link to="/portfolio" className="hover:text-white">Portfolio</Link></li>
+            <li><Link to="/contact" className="hover:text-white">Contact</Link></li>
           </ul>
         </div>
         <div>
           <h4 className="text-white font-semibold">Offerings</h4>
           <ul className="mt-3 space-y-2">
-            <li><Link to="/offerings" className="hover:text-white">Services</Link></li>
             <li><Link to="/offerings" className="hover:text-white">Products & Supplies</Link></li>
           </ul>
         </div>

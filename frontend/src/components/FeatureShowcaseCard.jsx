@@ -1,7 +1,7 @@
 export default function FeatureShowcaseCard({ title, desc, variant = "blue" }) {
   const base = "relative overflow-hidden rounded-[28px] p-6 text-white"
   const variants = {
-    blue: "bg-gradient-to-br from-blue-600 via-blue-500 to-blue-700",
+    blue: "bg-gradient-to-br from-orange-500 via-yellow-400 to-orange-600",
     white: "bg-gradient-to-br from-white via-white to-gray-100 text-neutral-900",
     gray: "bg-gradient-to-br from-gray-300 via-gray-200 to-gray-300 text-neutral-900",
     black: "bg-gradient-to-br from-neutral-900 via-neutral-950 to-black"
